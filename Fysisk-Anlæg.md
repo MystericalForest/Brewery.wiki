@@ -1,0 +1,1 @@
+Denne sektion beskriver de fysiske komponenter af bryganlægget, herunder opbygning, materialer og hvordan systemet er designet til at fungere i praksis. Her finder du information om udstyr, opsætning og layout af de fysiske dele af systemet.
