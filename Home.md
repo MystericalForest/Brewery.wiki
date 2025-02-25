@@ -1,7 +1,7 @@
 # Velkommen til Vestervang Bryglaugs brygudstyrs wiki!
 
 Denne wiki indeholder tre sektioner: 
-- **Brugervejledning**: Detaljeret guide til at bruge systemet.
+- **Brugervejledninger**: Detaljeret guide til at bruge systemet.
 - **Fejlfinding**: Hjælp til at løse almindelige problemer.
 - **Designdokumentation**: Arkitektur og designbeskrivelser af systemet.
 
