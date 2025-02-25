@@ -1,0 +1,1 @@
+I denne sektion gennemgår vi den elektriske installation, herunder forbindelser mellem komponenter som Raspberry Pi, Arduino, sensorer med videre. Du vil få detaljer om, hvordan de elektriske forbindelser er opbygget for at sikre korrekt funktionalitet og sikkerhed.
