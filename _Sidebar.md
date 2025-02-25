@@ -1,4 +1,4 @@
-[[Home]]
+[Vestervang Bryglaug](https://github.com/MystericalForest/Brewery/wiki/Vestervang-Bryglaug)
 - [[Brugervejledninger]]
   - [Generisk Brygvejledning](https://github.com/MystericalForest/Brewery/wiki/Generisk-Brygvejledning)
 - [Designdokumentation](https://github.com/MystericalForest/Brewery/wiki/Dokumentation-af-bryganl%C3%A6gget)
