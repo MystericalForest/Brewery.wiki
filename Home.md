@@ -3,6 +3,6 @@
 Denne wiki indeholder tre sektioner: 
 - **Brugervejledning**: Detaljeret guide til at bruge systemet.
 - **Fejlfinding**: Hjælp til at løse almindelige problemer.
-- **Design**: Arkitektur og designbeskrivelser af systemet.
+- **Designdokumentation**: Arkitektur og designbeskrivelser af systemet.
 
 I første omgang vil vi fokusere på designdokumentation, men i forbindelse med udviklingen vil de øvrige sektioner også blive beskrevet.
