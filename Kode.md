@@ -1,0 +1,1 @@
+Denne sektion dækker den softwarekode, der driver bryganlægget. Her finder du en grundig forklaring af, hvordan koden er struktureret, hvilke biblioteker der anvendes, og hvordan den interagerer med det fysiske og elektriske system for at automatisere brygningsprocessen.
